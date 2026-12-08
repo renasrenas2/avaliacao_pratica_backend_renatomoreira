@@ -1,0 +1,6 @@
+# Autor: Renato Moreira Santos Faria
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
